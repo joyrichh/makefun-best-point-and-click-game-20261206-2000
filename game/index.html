@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#13292c">
+  <meta name="description" content="A hand-painted, single-room point-and-click adventure. Find a spark. Choose what the light is for.">
+  <title>The Lighthouse Keeper's Last Light</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <main id="game" aria-label="The Lighthouse Keeper's Last Light">
+    <header class="masthead">
+      <div class="wordmark"><span class="eyebrow">A LITTLE ADVENTURE AT THE EDGE OF THE WORLD</span><h1>The Lighthouse Keeper’s <em>Last Light</em></h1></div>
+      <div class="storm-block" data-system="storm"><span class="eyebrow">STORM APPROACHING</span><div><span class="storm-icon">≋</span> <time id="storm-clock">08:00</time><span class="subtle">no need to hurry</span></div></div>
+      <div class="top-controls"><button id="sound" aria-pressed="false" data-system="sound">♪ Sound off</button><button id="restart" data-system="restart">↺ Restart</button></div>
+    </header>
+
+    <section class="scene-frame" aria-label="Mira's painted lighthouse cottage" data-system="scene">
+      <canvas id="scene" width="1200" height="600" aria-label="A warm cottage overlooking a stormy sea: fireplace, Mira, rug, sea-chest, desk, brass lantern and a window."></canvas>
+      <div class="scene-caption"><span class="tiny-diamond">✧</span> NORTH REACH LIGHTHOUSE <span class="caption-rule"></span><span id="scene-mood">the last blue hour</span></div>
+      <div id="hotspots" data-system="hotspots"></div>
+      <div id="scene-notice" aria-live="polite"></div>
+      <div class="scene-bottom"><span>ONE ROOM. ONE LIGHT. YOUR CHOICE.</span><span id="attention-label">Click something that catches your eye ↗</span></div>
+    </section>
+
+    <aside class="sidebar">
+      <section class="journal panel" data-system="objectives">
+        <div class="section-heading"><span class="eyebrow">MIRA’S NOTEBOOK</span><span class="chapter">I</span></div>
+        <h2>Before the dark</h2><p class="intro">The great light has gone out.<br>There is still a little time.</p>
+        <ol id="objectives"></ol>
+        <div class="notebook-footer"><span id="progress-label">0 / 3 preparations</span><span class="tiny-diamond">✦</span></div>
+      </section>
+      <section class="fuel-panel panel" data-system="fuel"><div class="section-heading"><span class="eyebrow">LANTERN RESERVE</span><span id="fuel-label">EMPTY</span></div><div class="fuel-track"><div id="fuel-fill"></div><span></span><span></span><span></span></div><p id="fuel-note">A little oil. A single spark.</p></section>
+      <section class="endings-panel panel" data-system="endings"><div class="section-heading"><span class="eyebrow">WAYS THE NIGHT CAN END</span><span id="ending-count">0 / 2</span></div><div id="ending-rescue" class="ending-row"><span>◇</span> The Rescue <span class="ending-status">undiscovered</span></div><div id="ending-quiet" class="ending-row"><span>◇</span> The Quiet Night <span class="ending-status">undiscovered</span></div></section>
+      <section class="help-panel panel" data-system="hints"><div class="section-heading"><span class="eyebrow">A NUDGE, NOT A SPOILER</span><span>?</span></div><button id="hint">Ask the sea for a hint <span>↗</span></button><p id="hint-counter">Three gentle hints, always available.</p></section>
+      <p class="sidebar-footnote">No hurry. Everything is in this room.</p>
+    </aside>
+
+    <section id="dialogue" aria-label="Dialogue" data-system="dialogue">
+      <button id="advance" aria-label="Reveal or advance dialogue"><span class="speaker-medallion" id="speaker-initial">M</span><span class="dialogue-content"><span id="speaker" class="eyebrow">MIRA · THE KEEPER</span><span id="dialogue-text" aria-live="polite"></span><span id="dialogue-cue">click to linger / continue</span></span></button>
+      <div id="choices" aria-label="Choose what the lantern is for" hidden><button id="choose-rescue">Signal the ship <span>↗</span></button><button id="choose-quiet">Keep the quiet night <span>☾</span></button></div>
+    </section>
+
+    <section class="inventory-panel" aria-label="Inventory: select an object, then an object or hotspot" data-system="inventory"><div class="inventory-title"><span class="eyebrow">IN YOUR POCKETS</span><span id="inventory-guide">Select → use or combine</span></div><div id="inventory"></div><div id="selection-label">Nothing selected</div></section>
+    <footer class="page-footer"><span>THE LIGHTHOUSE KEEPER’S LAST LIGHT</span><span>A hand-painted night, made entirely of code.</span><span id="session-label">Progress kept for this visit</span></footer>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

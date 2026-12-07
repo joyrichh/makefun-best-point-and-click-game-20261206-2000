@@ -1,0 +1,5 @@
+Buat game point-and-click terbaik — "The Lighthouse Keeper's Last Light":
+mini-adventure lengkap dalam satu scene yang dilukis lewat code, puzzle chain
+nyata (kunci → peti → minyak + pemantik → lentera menyala → pilihan ending
+lewat dialogue), 2 ending, 12 sistem terlihat di layar. Build-nya harus
+perfect, jangan asal build.

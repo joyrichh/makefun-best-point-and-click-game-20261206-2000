@@ -1,0 +1,9 @@
+{
+  "viewport": { "width": 1280, "height": 800 },
+  "shots": [
+    { "name": "start", "query": "?shot=start&seed=1", "file": "1-cover.jpg", "description": "Mira, four marked hotspots, notebook, dialogue and oil plus flint in her pockets." },
+    { "name": "play", "query": "?shot=play&seed=1", "file": "2-examine.jpg", "description": "Key discovery: the rug folded aside, brass key highlighted in Mira's pockets, sea-chest still locked, and her discovery line." },
+    { "name": "combine", "query": "?shot=combine&seed=1", "file": "3-combine.jpg", "description": "Choice, before either ending: lantern lit with beam, Pip recalling the rug and drawer with no fumbling, both ending buttons visible, notebook 3/3, ending tracker 0/2." },
+    { "name": "ending", "query": "?shot=ending&seed=1", "file": "4-ending.jpg", "description": "Completed Rescue: beam on, ship turning into the light, Pip's aftermath, The Rescue discovered (1/2), notebook 3/3, no choice buttons or end overlay." }
+  ]
+}
